@@ -30,7 +30,7 @@ public class Read_UI_Value_Sample : MonoBehaviour
     //Ejemplo slider
 
     public void Start()
-    {
+    { 
         textSlider.text = (miSlider.value * 100).ToString("F1") + "%";
         //languageChanger = GetComponent<LanguageChanger>();
     }
@@ -39,7 +39,8 @@ public class Read_UI_Value_Sample : MonoBehaviour
     public TMP_Text textSlider;
 
     public void OnSliderChanged()
-    { 
+    {
+        Debug.Log($"{this.gameObject.name} changed, value {miSlider.value}");
         textSlider.text = (miSlider.value * 100).ToString("F1") + "%";
     }
 
