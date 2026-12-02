@@ -22937,9 +22937,9 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 278796456}
+      - m_Target: {fileID: 278796458}
         m_TargetAssemblyTypeName: Read_UI_Value_Sample, Assembly-CSharp
-        m_MethodName: 
+        m_MethodName: OnSliderChanged
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
