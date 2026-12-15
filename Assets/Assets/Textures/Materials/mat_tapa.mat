@@ -39,7 +39,7 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _BASE_COLOR_MAP:
-        m_Texture: {fileID: 2800000, guid: 6fb71aa369d49634aa9b1c755e6c11bd, type: 3}
+        m_Texture: {fileID: 2800000, guid: ce72d1b85337a0b4996bc6c18ff8412f, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BUMP_MAP:
