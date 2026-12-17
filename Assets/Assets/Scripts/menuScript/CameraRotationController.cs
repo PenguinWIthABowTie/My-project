@@ -10,13 +10,12 @@ public class CameraRotationController : MonoBehaviour
 
     private Vector3 startPosition;
 
-    public GameObject book;
-    Animator anim;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         startPosition = transform.position;
-        anim = book.GetComponent<Animator>();
+
     }
 
     // Update is called once per frame
@@ -35,8 +34,4 @@ public class CameraRotationController : MonoBehaviour
 
     }
 
-    public void BookOpened()
-    {
-        anim.SetTrigger("OpenBook");
-    }
 }

@@ -217,7 +217,7 @@ ModelImporter:
       maskSource: {instanceID: 0}
       additiveReferencePoseFrame: 0
     - serializedVersion: 16
-      name: close_book
+      name: CloseBook
       takeName: Take 001
       internalID: 6234510843852800090
       firstFrame: 201
